@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coding Test</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="exam-container">
+
+  <!-- Header -->
+  <div class="exam-header">
+    <h2>Coding Test</h2>
+    <span>2 Questions</span>
+  </div>
+
+  <!-- Question -->
+  <div class="question-area">
+    <p id="codingQuestion">Loading question...</p>
+  </div>
+
+  <!-- Language Selector -->
+  <label><strong>Select Language:</strong></label>
+  <select id="languageSelect">
+    <option value="c">C</option>
+    <option value="cpp">C++</option>
+    <option value="java">Java</option>
+  </select>
+
+  <!-- Code Editor -->
+  <textarea
+    id="codeArea"
+    rows="15"
+    style="width:100%; font-family: monospace; font-size:15px;"
+  ></textarea>
+
+  <!-- Footer -->
+  <div class="exam-footer">
+    <button id="nextCodeBtn">Next</button>
+  </div>
+
+</div>
+
+<!-- IMPORTANT: JS at bottom -->
+<script src="../js/coding.js"></script>
+</body>
+</html>
